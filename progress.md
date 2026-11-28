@@ -21,7 +21,8 @@ _Last updated: 2026-10-19_
 ### Phase 1 — Foundations
 - [ ] Add `.env.example` (`pyproject.toml` and requirements files are done).
 - [ ] Add `infra/docker/docker-compose.yml` (Redis, Kafka, Zookeeper, API, worker).
-- [ ] Add GitHub Actions workflow `.github/workflows/ci.yml` (ruff, mypy, pytest).
+- [x] Add GitHub Actions workflow `.github/workflows/ci.yml` (ruff check, ruff format, pytest on Python 3.10-3.12).
+- [ ] Extend CI with mypy (needs a type-check configuration first) and Docker image builds (needs Dockerfiles).
 - [ ] Add pre-commit configuration.
 
 ### Phase 2 — API & Spatial Layer
