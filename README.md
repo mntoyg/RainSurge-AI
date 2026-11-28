@@ -28,4 +28,4 @@ Project scaffolding only. See [progress.md](progress.md) for the roadmap.
 
 ## License
 
-To be decided before the first public release.
+Licensed under the [Apache License, Version 2.0](LICENSE).
