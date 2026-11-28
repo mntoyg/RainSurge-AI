@@ -13,6 +13,7 @@ Hyper-local dynamic pricing and demand forecasting engine. RainSurge AI predicts
 | [architecture.md](architecture.md) | System design, tech stack, folder structure, CI/CD |
 | [progress.md](progress.md) | Done and planned work |
 | [handoff.md](handoff.md) | Fixed issues and open problems |
+| [ROADMAP.md](ROADMAP.md) | Open-source roadmap and milestones |
 
 ## References
 
